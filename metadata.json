@@ -1,0 +1,8 @@
+{
+  "name": "Crown Creative AI",
+  "description": "A premium multi-modal creative suite for generating high-quality images, videos, copy, and real-time AI consultations using the latest Gemini models.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
